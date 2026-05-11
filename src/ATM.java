@@ -4,10 +4,8 @@ public class ATM {
     private double depositAmount;
     private double withdrawAmount;
 
-    public ATM(double balance, double depositAmount, double withdrawAmount) {
-        this.balance = balance;
-        this.depositAmount = depositAmount;
-        this.withdrawAmount = withdrawAmount;
+    public ATM() {
+
     }
 
     public double getBalance() {

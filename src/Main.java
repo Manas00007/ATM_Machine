@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        AtmOperation op=new AtmOperataionsImplementation();
         int atmNumber=12345;
         int atmPin=123;
 
@@ -26,6 +27,8 @@ public class Main {
             while(choice>=1 && choice<5){
                 switch(choice){
                     case 1:
+
+
 
                 }
             }
